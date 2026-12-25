@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light dark;
+  --surface: #ffffff;
+  --page: #f9f9f9;
+  --text: #191919;
+  --text-soft: #666666;
+  --grid: #e7e7e7;
+  --baseline: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.1);
+  --part-build: #257de0;
+  --part-running: #f47230;
+  --part-energy: #00b894;
+  --part-materials: #f2a600;
+  --part-storage: #ee7fac;
+  --part-emissions: #008a17;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #191919;
+    --page: #0b0b0b;
+    --text: #efefef;
+    --text-soft: #9c9c9c;
+    --grid: #303030;
+    --baseline: #474747;
+    --border: rgba(255, 255, 255, 0.1);
+    --part-build: #338ced;
+    --part-running: #e76624;
+    --part-energy: #00a888;
+    --part-materials: #d28e05;
+    --part-storage: #e24d8b;
+    --part-emissions: #0aac23;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+main { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+header p { max-width: 70ch; }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 0; }
+h3 { font-size: 16px; margin: 28px 0 0; }
+p { margin: 4px 0; }
+a { color: inherit; }
+section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 16px;
+}
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.note, .lever p, .lever summary, .ranking p { color: var(--text-soft); font-size: 13px; }
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+button:hover { background: var(--grid); }
+:focus-visible { outline: 2px solid var(--part-build); outline-offset: 2px; }
+.levers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px 28px;
+  margin-top: 16px;
+}
+.lever-top { display: flex; justify-content: space-between; gap: 12px; }
+.lever output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lever input { width: 100%; accent-color: var(--part-build); }
+.lever summary { cursor: pointer; }
+ul { padding-left: 20px; margin: 8px 0 0; }

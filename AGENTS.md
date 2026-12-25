@@ -5,7 +5,7 @@ A set of projects about removing CO2 from the air. Read [README.md](README.md) f
 ## Layout
 
 - Each project lives in its own top-level folder with its own `README.md`, code, data and checks. Don't share code between projects until two of them need it.
-- `cost-map/`: what each removal method costs per ton, and what would lower it.
+- `cost-map/`: a web page showing what each removal method costs per ton, and what would lower it. Its `README.md` has a code map. Check it with `npm run check`.
 
 When you add, rename or finish a project, update this list and the table in `README.md` in the same pull request.
 

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cost map</title>
+    <link rel="stylesheet" href="/src/ui/style.css" />
+    <link rel="stylesheet" href="/src/ui/charts.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>What does it cost to remove a ton of CO2?</h1>
+        <p>
+          Move a slider to see what drives the cost of four ways to take CO2 out of the air. Costs are in 2019 US dollars
+          per net metric ton: what is removed, minus what the method itself emits. They are study estimates, not prices
+          anyone has paid.
+        </p>
+      </header>
+      <section aria-labelledby="shared-title">
+        <div class="heading">
+          <h2 id="shared-title">Prices and conditions</h2>
+          <button type="button" id="reset">Reset everything</button>
+        </div>
+        <div id="shared" class="levers"></div>
+      </section>
+      <section aria-labelledby="compare-title">
+        <h2 id="compare-title">Cost per net ton</h2>
+        <p class="note">Pick a method to look closer.</p>
+        <div id="compare"></div>
+      </section>
+      <section aria-labelledby="method-title">
+        <h2 id="method-title"></h2>
+        <p id="method-summary"></p>
+        <div id="method-levers" class="levers"></div>
+        <h3>What would lower the cost most</h3>
+        <p class="note">Each bar moves one slider from where it is now to the best value in a published study.</p>
+        <div id="ranking"></div>
+        <h3>Keep in mind</h3>
+        <ul id="caveats"></ul>
+      </section>
+      <section aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <ul id="sources"></ul>
+      </section>
+    </main>
+    <div id="tooltip" role="status" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

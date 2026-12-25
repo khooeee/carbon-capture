@@ -14,7 +14,7 @@ Each project has its own folder.
 
 | Folder | What it is | Status |
 | --- | --- | --- |
-| [cost-map](cost-map/) | A page where you change things like energy price or uptime and see the cost per ton move | In progress |
+| [cost-map](cost-map/) | A page where you change things like energy price or uptime and see the cost per ton move | First version, needs an expert check |
 
 Ideas that depend on what the cost map shows:
 
@@ -29,7 +29,7 @@ Ideas that depend on what the cost map shows:
 4. **Check** it with someone who runs a plant or a lab.
 5. **Pick one bet**, and write down what result would make us quit.
 
-Steps 1–3 are the cost map. No other project starts until step 5, unless we decide otherwise.
+Steps 1–3 are the [cost map](cost-map/), which has a first version. Step 4 is next. No other project starts until step 5, unless we decide otherwise.
 
 ## What this won't do
 
