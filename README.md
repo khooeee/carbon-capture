@@ -6,7 +6,12 @@ The focus is taking CO2 out of the air, not catching it at smokestacks.
 
 ## Why start with cost
 
-Removing a ton of CO2 from the air costs hundreds of dollars today. A common long-term target is $100. Before picking a problem to work on, we want to know which costs are large, which can move, and by how much.
+Our [cost map](cost-map/) compares removal methods against a target of $100 per net metric ton of CO₂ in 2019 US dollars. Before picking a problem to work on, we want to know which costs are large, which can move, and by how much.
+
+## Research
+
+- [What makes air capture expensive?](research/) compares the cost of moving air with the rest of the plant and summarizes results from wind, solar and farmland trials.
+- [Can an inexpensive coating capture CO₂ for years outdoors?](research/coatings.md) checks how long materials lasted in tests and how much we could pay for a solar collector.
 
 ## Projects
 
@@ -16,10 +21,10 @@ Each project has its own folder.
 | --- | --- | --- |
 | [cost-map](cost-map/) | A page where you change things like energy price or uptime and see the cost per ton move | First version, needs an expert check |
 
-Ideas that depend on what the cost map shows:
+Two ideas depend on what the cost map shows.
 
-- **Material search:** rank promising CO2-absorbing materials from open data. Needs a lab to test any find.
-- **Proof tool:** turn soil measurements into tons removed, with error bars. Needs field data from others.
+- **Material search** would rank materials by the CO₂ they can collect and release over their working life. A lab would need to test the strongest candidates.
+- **Proof tool** would turn soil measurements into estimates of tons removed, with error bars. It needs field data from others.
 
 ## Plan
 
