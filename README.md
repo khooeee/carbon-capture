@@ -39,3 +39,7 @@ Steps 1–3 are the [cost map](cost-map/), which has a first version. Step 4 is 
 ## What this won't do
 
 Software alone won't capture any CO2. The aim is to find out where effort pays off, then help the people who build plants, run labs or work fields.
+
+## License
+
+[MIT](LICENSE). The studies we link to keep their own terms.
